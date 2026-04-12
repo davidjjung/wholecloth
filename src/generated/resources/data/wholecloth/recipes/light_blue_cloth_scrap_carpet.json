@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "carpet",
+  "key": {
+    "#": {
+      "item": "wholecloth:light_blue_cloth_scrap_block"
+    }
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "count": 3,
+    "item": "wholecloth:light_blue_cloth_scrap_carpet"
+  },
+  "show_notification": true
+}

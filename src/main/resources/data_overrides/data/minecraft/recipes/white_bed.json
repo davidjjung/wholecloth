@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "bed",
+  "key": {
+    "C": {
+      "item": "wholecloth:cloth_scrap"
+    },
+    "#": [
+      {
+        "item": "minecraft:white_wool"
+      },
+      {
+        "item": "wholecloth:white_cloth_scrap_block"
+      },
+      {
+        "item": "wholecloth:cloth_scrap_block"
+      }
+    ],
+    "X": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "pattern": [
+    "CCC",
+    "###",
+    "XXX"
+  ],
+  "result": {
+    "item": "minecraft:white_bed"
+  },
+  "show_notification": true
+}

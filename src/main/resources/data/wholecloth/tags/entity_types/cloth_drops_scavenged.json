@@ -1,0 +1,35 @@
+{
+  "values": [
+    "minecraft:zombie",
+    "minecraft:husk",
+    "minecraft:drowned",
+    "minecraft:witch",
+    "minecraft:zombified_piglin",
+    "minecraft:piglin_brute",
+    "minecraft:piglin",
+    {
+      "id": "windswept:chilled",
+      "required": false
+    },
+    {
+      "id": "dungeons_mobs:fungus_thrower",
+      "required": false
+    },
+    {
+      "id": "dungeons_mobs:zombified_fungus_thrower",
+      "required": false
+    },
+    {
+      "id": "dungeons_mobs:jungle_zombie",
+      "required": false
+    },
+    {
+      "id": "dungeons_mobs:frozen_zombie",
+      "required": false
+    },
+    {
+      "id": "dungeons_mobs:wraith",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "entries": [
+    "wholecloth:cloth",
+    "wholecloth:scavenging_cloth",
+    "wholecloth:add_loot_simple_dungeon",
+    "wholecloth:add_loot_underwater_ruin_small",
+    "wholecloth:add_loot_abandoned_mineshaft",
+    "wholecloth:add_loot_piglin_bartering"
+  ]
+}

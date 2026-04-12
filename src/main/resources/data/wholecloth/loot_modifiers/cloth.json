@@ -1,0 +1,22 @@
+{
+  "type": "wholecloth:add_item",
+  "conditions": [
+    {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "type": "#wholecloth:cloth_drops"
+      }
+    },
+    {
+      "condition": "minecraft:killed_by_player"
+    },
+    {
+      "condition": "minecraft:random_chance_with_looting",
+      "chance": 0.75,
+      "looting_multiplier": 0.075
+    }
+  ],
+  "item": "wholecloth:cloth_scrap",
+  "count": 1
+}

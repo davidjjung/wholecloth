@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "wholecloth:block/brown_cloth_scrap_block"
+  }
+}

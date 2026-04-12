@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/carpet",
+  "textures": {
+    "wool": "wholecloth:block/light_gray_cloth_scrap_block"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "cloth_carpet",
+  "ingredients": [
+    {
+      "item": "minecraft:orange_dye"
+    },
+    [
+      {
+        "item": "wholecloth:black_cloth_scrap_carpet"
+      },
+      {
+        "item": "wholecloth:blue_cloth_scrap_carpet"
+      },
+      {
+        "item": "wholecloth:brown_cloth_scrap_carpet"
+      },
+      {
+        "item": "wholecloth:cyan_cloth_scrap_carpet"
+      },
+      {
+        "item": "wholecloth:gray_cloth_scrap_carpet"
+      },
+      {
+        "item": "wholecloth:green_cloth_scrap_carpet"
+      },
+      {
+        "item": "wholecloth:light_blue_cloth_scrap_carpet"
+      },
+      {
+        "item": "wholecloth:light_gray_cloth_scrap_carpet"
+      },
+      {
+        "item": "wholecloth:lime_cloth_scrap_carpet"
+      },
+      {
+        "item": "wholecloth:magenta_cloth_scrap_carpet"
+      },
+      {
+        "item": "wholecloth:pink_cloth_scrap_carpet"
+      },
+      {
+        "item": "wholecloth:purple_cloth_scrap_carpet"
+      },
+      {
+        "item": "wholecloth:red_cloth_scrap_carpet"
+      },
+      {
+        "item": "wholecloth:yellow_cloth_scrap_carpet"
+      },
+      {
+        "item": "wholecloth:white_cloth_scrap_carpet"
+      }
+    ]
+  ],
+  "result": {
+    "item": "wholecloth:orange_cloth_scrap_carpet"
+  }
+}

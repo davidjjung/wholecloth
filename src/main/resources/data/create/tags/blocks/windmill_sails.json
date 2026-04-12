@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "wholecloth:cloth_scrap_block",
+    "wholecloth:white_cloth_scrap_block",
+    "wholecloth:orange_cloth_scrap_block",
+    "wholecloth:magenta_cloth_scrap_block",
+    "wholecloth:light_blue_cloth_scrap_block",
+    "wholecloth:yellow_cloth_scrap_block",
+    "wholecloth:lime_cloth_scrap_block",
+    "wholecloth:pink_cloth_scrap_block",
+    "wholecloth:gray_cloth_scrap_block",
+    "wholecloth:light_gray_cloth_scrap_block",
+    "wholecloth:cyan_cloth_scrap_block",
+    "wholecloth:purple_cloth_scrap_block",
+    "wholecloth:blue_cloth_scrap_block",
+    "wholecloth:brown_cloth_scrap_block",
+    "wholecloth:green_cloth_scrap_block",
+    "wholecloth:red_cloth_scrap_block",
+    "wholecloth:black_cloth_scrap_block"
+  ]
+}
