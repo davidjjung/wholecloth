@@ -1,58 +1,57 @@
 package com.davigj.wholecloth.core.registry;
 
 import com.davigj.wholecloth.core.WholeCloth;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
-import net.minecraftforge.registries.DeferredRegister;
-import net.minecraftforge.registries.ForgeRegistries;
-import net.minecraftforge.registries.RegistryObject;
+import net.neoforged.neoforge.registries.DeferredRegister;
 
 import java.util.function.Supplier;
 
 public class WCItems {
     public static final DeferredRegister<Item> ITEMS;
 
-    public static final RegistryObject<Item> CLOTH_SCRAP;
+    public static final Supplier<Item> CLOTH_SCRAP;
 
-    public static final RegistryObject<Item> CLOTH_SCRAP_BLOCK;
-    public static final RegistryObject<Item> WHITE_CLOTH_SCRAP_BLOCK;
-    public static final RegistryObject<Item> ORANGE_CLOTH_SCRAP_BLOCK;
-    public static final RegistryObject<Item> MAGENTA_CLOTH_SCRAP_BLOCK;
-    public static final RegistryObject<Item> LIGHT_BLUE_CLOTH_SCRAP_BLOCK;
-    public static final RegistryObject<Item> YELLOW_CLOTH_SCRAP_BLOCK;
-    public static final RegistryObject<Item> LIME_CLOTH_SCRAP_BLOCK;
-    public static final RegistryObject<Item> PINK_CLOTH_SCRAP_BLOCK;
-    public static final RegistryObject<Item> GRAY_CLOTH_SCRAP_BLOCK;
-    public static final RegistryObject<Item> LIGHT_GRAY_CLOTH_SCRAP_BLOCK;
-    public static final RegistryObject<Item> CYAN_CLOTH_SCRAP_BLOCK;
-    public static final RegistryObject<Item> PURPLE_CLOTH_SCRAP_BLOCK;
-    public static final RegistryObject<Item> BLUE_CLOTH_SCRAP_BLOCK;
-    public static final RegistryObject<Item> BROWN_CLOTH_SCRAP_BLOCK;
-    public static final RegistryObject<Item> GREEN_CLOTH_SCRAP_BLOCK;
-    public static final RegistryObject<Item> RED_CLOTH_SCRAP_BLOCK;
-    public static final RegistryObject<Item> BLACK_CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Item> CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Item> WHITE_CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Item> ORANGE_CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Item> MAGENTA_CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Item> LIGHT_BLUE_CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Item> YELLOW_CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Item> LIME_CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Item> PINK_CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Item> GRAY_CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Item> LIGHT_GRAY_CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Item> CYAN_CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Item> PURPLE_CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Item> BLUE_CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Item> BROWN_CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Item> GREEN_CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Item> RED_CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Item> BLACK_CLOTH_SCRAP_BLOCK;
 
-    public static final RegistryObject<Item> CLOTH_SCRAP_CARPET;
-    public static final RegistryObject<Item> WHITE_CLOTH_SCRAP_CARPET;
-    public static final RegistryObject<Item> ORANGE_CLOTH_SCRAP_CARPET;
-    public static final RegistryObject<Item> MAGENTA_CLOTH_SCRAP_CARPET;
-    public static final RegistryObject<Item> LIGHT_BLUE_CLOTH_SCRAP_CARPET;
-    public static final RegistryObject<Item> YELLOW_CLOTH_SCRAP_CARPET;
-    public static final RegistryObject<Item> LIME_CLOTH_SCRAP_CARPET;
-    public static final RegistryObject<Item> PINK_CLOTH_SCRAP_CARPET;
-    public static final RegistryObject<Item> GRAY_CLOTH_SCRAP_CARPET;
-    public static final RegistryObject<Item> LIGHT_GRAY_CLOTH_SCRAP_CARPET;
-    public static final RegistryObject<Item> CYAN_CLOTH_SCRAP_CARPET;
-    public static final RegistryObject<Item> PURPLE_CLOTH_SCRAP_CARPET;
-    public static final RegistryObject<Item> BLUE_CLOTH_SCRAP_CARPET;
-    public static final RegistryObject<Item> BROWN_CLOTH_SCRAP_CARPET;
-    public static final RegistryObject<Item> GREEN_CLOTH_SCRAP_CARPET;
-    public static final RegistryObject<Item> RED_CLOTH_SCRAP_CARPET;
-    public static final RegistryObject<Item> BLACK_CLOTH_SCRAP_CARPET;
+    public static final Supplier<Item> CLOTH_SCRAP_CARPET;
+    public static final Supplier<Item> WHITE_CLOTH_SCRAP_CARPET;
+    public static final Supplier<Item> ORANGE_CLOTH_SCRAP_CARPET;
+    public static final Supplier<Item> MAGENTA_CLOTH_SCRAP_CARPET;
+    public static final Supplier<Item> LIGHT_BLUE_CLOTH_SCRAP_CARPET;
+    public static final Supplier<Item> YELLOW_CLOTH_SCRAP_CARPET;
+    public static final Supplier<Item> LIME_CLOTH_SCRAP_CARPET;
+    public static final Supplier<Item> PINK_CLOTH_SCRAP_CARPET;
+    public static final Supplier<Item> GRAY_CLOTH_SCRAP_CARPET;
+    public static final Supplier<Item> LIGHT_GRAY_CLOTH_SCRAP_CARPET;
+    public static final Supplier<Item> CYAN_CLOTH_SCRAP_CARPET;
+    public static final Supplier<Item> PURPLE_CLOTH_SCRAP_CARPET;
+    public static final Supplier<Item> BLUE_CLOTH_SCRAP_CARPET;
+    public static final Supplier<Item> BROWN_CLOTH_SCRAP_CARPET;
+    public static final Supplier<Item> GREEN_CLOTH_SCRAP_CARPET;
+    public static final Supplier<Item> RED_CLOTH_SCRAP_CARPET;
+    public static final Supplier<Item> BLACK_CLOTH_SCRAP_CARPET;
 
     static {
-        ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, WholeCloth.MOD_ID);
+        ITEMS = DeferredRegister.create(Registries.ITEM, WholeCloth.MOD_ID);
         CLOTH_SCRAP = register("cloth_scrap", () -> new Item(new Item.Properties()));
 
         CLOTH_SCRAP_BLOCK = register("cloth_scrap_block", () -> {
@@ -167,7 +166,7 @@ public class WCItems {
     public WCItems() {
     }
 
-    public static RegistryObject<Item> register(String name, Supplier<Item> supplier) {
+    public static Supplier<Item> register(String name, Supplier<Item> supplier) {
         return ITEMS.register(name, supplier);
     }
 }

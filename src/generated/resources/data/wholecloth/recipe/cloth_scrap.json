@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "cloth_scrap",
+  "ingredients": [
+    {
+      "item": "wholecloth:cloth_scrap_block"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "wholecloth:cloth_scrap"
+  }
+}

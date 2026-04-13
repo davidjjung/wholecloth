@@ -11,6 +11,6 @@ public class WCBlockTags {
     public static final TagKey<Block> CLOTH_CARPETS = blockTag("cloth_carpets");
 
     private static TagKey<Block> blockTag(String path) {
-        return BlockTags.create(new ResourceLocation(WholeCloth.MOD_ID, path));
+        return BlockTags.create(ResourceLocation.fromNamespaceAndPath(WholeCloth.MOD_ID, path));
     }
 }

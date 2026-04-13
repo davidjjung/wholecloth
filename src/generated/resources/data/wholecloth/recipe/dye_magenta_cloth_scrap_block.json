@@ -1,0 +1,61 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "cloth_block",
+  "ingredients": [
+    {
+      "item": "minecraft:magenta_dye"
+    },
+    [
+      {
+        "item": "wholecloth:black_cloth_scrap_block"
+      },
+      {
+        "item": "wholecloth:blue_cloth_scrap_block"
+      },
+      {
+        "item": "wholecloth:brown_cloth_scrap_block"
+      },
+      {
+        "item": "wholecloth:cyan_cloth_scrap_block"
+      },
+      {
+        "item": "wholecloth:gray_cloth_scrap_block"
+      },
+      {
+        "item": "wholecloth:green_cloth_scrap_block"
+      },
+      {
+        "item": "wholecloth:light_blue_cloth_scrap_block"
+      },
+      {
+        "item": "wholecloth:light_gray_cloth_scrap_block"
+      },
+      {
+        "item": "wholecloth:lime_cloth_scrap_block"
+      },
+      {
+        "item": "wholecloth:orange_cloth_scrap_block"
+      },
+      {
+        "item": "wholecloth:pink_cloth_scrap_block"
+      },
+      {
+        "item": "wholecloth:purple_cloth_scrap_block"
+      },
+      {
+        "item": "wholecloth:red_cloth_scrap_block"
+      },
+      {
+        "item": "wholecloth:yellow_cloth_scrap_block"
+      },
+      {
+        "item": "wholecloth:white_cloth_scrap_block"
+      }
+    ]
+  ],
+  "result": {
+    "count": 1,
+    "id": "wholecloth:magenta_cloth_scrap_block"
+  }
+}

@@ -1,57 +1,57 @@
 package com.davigj.wholecloth.core.registry;
 
 import com.davigj.wholecloth.core.WholeCloth;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.CarpetBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
-import net.minecraftforge.registries.DeferredRegister;
-import net.minecraftforge.registries.ForgeRegistries;
-import net.minecraftforge.registries.RegistryObject;
+import net.neoforged.neoforge.registries.DeferredRegister;
 
 import java.util.function.Supplier;
 
 public class WCBlocks {
     public static final DeferredRegister<Block> BLOCKS;
-    public static final RegistryObject<Block> CLOTH_SCRAP_BLOCK;
-    public static final RegistryObject<Block> WHITE_CLOTH_SCRAP_BLOCK;
-    public static final RegistryObject<Block> ORANGE_CLOTH_SCRAP_BLOCK;
-    public static final RegistryObject<Block> MAGENTA_CLOTH_SCRAP_BLOCK;
-    public static final RegistryObject<Block> LIGHT_BLUE_CLOTH_SCRAP_BLOCK;
-    public static final RegistryObject<Block> YELLOW_CLOTH_SCRAP_BLOCK;
-    public static final RegistryObject<Block> LIME_CLOTH_SCRAP_BLOCK;
-    public static final RegistryObject<Block> PINK_CLOTH_SCRAP_BLOCK;
-    public static final RegistryObject<Block> GRAY_CLOTH_SCRAP_BLOCK;
-    public static final RegistryObject<Block> LIGHT_GRAY_CLOTH_SCRAP_BLOCK;
-    public static final RegistryObject<Block> CYAN_CLOTH_SCRAP_BLOCK;
-    public static final RegistryObject<Block> PURPLE_CLOTH_SCRAP_BLOCK;
-    public static final RegistryObject<Block> BLUE_CLOTH_SCRAP_BLOCK;
-    public static final RegistryObject<Block> BROWN_CLOTH_SCRAP_BLOCK;
-    public static final RegistryObject<Block> GREEN_CLOTH_SCRAP_BLOCK;
-    public static final RegistryObject<Block> RED_CLOTH_SCRAP_BLOCK;
-    public static final RegistryObject<Block> BLACK_CLOTH_SCRAP_BLOCK;
 
-    public static final RegistryObject<Block> CLOTH_SCRAP_CARPET;
-    public static final RegistryObject<Block> WHITE_CLOTH_SCRAP_CARPET;
-    public static final RegistryObject<Block> ORANGE_CLOTH_SCRAP_CARPET;
-    public static final RegistryObject<Block> MAGENTA_CLOTH_SCRAP_CARPET;
-    public static final RegistryObject<Block> LIGHT_BLUE_CLOTH_SCRAP_CARPET;
-    public static final RegistryObject<Block> YELLOW_CLOTH_SCRAP_CARPET;
-    public static final RegistryObject<Block> LIME_CLOTH_SCRAP_CARPET;
-    public static final RegistryObject<Block> PINK_CLOTH_SCRAP_CARPET;
-    public static final RegistryObject<Block> GRAY_CLOTH_SCRAP_CARPET;
-    public static final RegistryObject<Block> LIGHT_GRAY_CLOTH_SCRAP_CARPET;
-    public static final RegistryObject<Block> CYAN_CLOTH_SCRAP_CARPET;
-    public static final RegistryObject<Block> PURPLE_CLOTH_SCRAP_CARPET;
-    public static final RegistryObject<Block> BLUE_CLOTH_SCRAP_CARPET;
-    public static final RegistryObject<Block> BROWN_CLOTH_SCRAP_CARPET;
-    public static final RegistryObject<Block> GREEN_CLOTH_SCRAP_CARPET;
-    public static final RegistryObject<Block> RED_CLOTH_SCRAP_CARPET;
-    public static final RegistryObject<Block> BLACK_CLOTH_SCRAP_CARPET;
+    public static final Supplier<Block> CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Block> WHITE_CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Block> ORANGE_CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Block> MAGENTA_CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Block> LIGHT_BLUE_CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Block> YELLOW_CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Block> LIME_CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Block> PINK_CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Block> GRAY_CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Block> LIGHT_GRAY_CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Block> CYAN_CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Block> PURPLE_CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Block> BLUE_CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Block> BROWN_CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Block> GREEN_CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Block> RED_CLOTH_SCRAP_BLOCK;
+    public static final Supplier<Block> BLACK_CLOTH_SCRAP_BLOCK;
+
+    public static final Supplier<Block> CLOTH_SCRAP_CARPET;
+    public static final Supplier<Block> WHITE_CLOTH_SCRAP_CARPET;
+    public static final Supplier<Block> ORANGE_CLOTH_SCRAP_CARPET;
+    public static final Supplier<Block> MAGENTA_CLOTH_SCRAP_CARPET;
+    public static final Supplier<Block> LIGHT_BLUE_CLOTH_SCRAP_CARPET;
+    public static final Supplier<Block> YELLOW_CLOTH_SCRAP_CARPET;
+    public static final Supplier<Block> LIME_CLOTH_SCRAP_CARPET;
+    public static final Supplier<Block> PINK_CLOTH_SCRAP_CARPET;
+    public static final Supplier<Block> GRAY_CLOTH_SCRAP_CARPET;
+    public static final Supplier<Block> LIGHT_GRAY_CLOTH_SCRAP_CARPET;
+    public static final Supplier<Block> CYAN_CLOTH_SCRAP_CARPET;
+    public static final Supplier<Block> PURPLE_CLOTH_SCRAP_CARPET;
+    public static final Supplier<Block> BLUE_CLOTH_SCRAP_CARPET;
+    public static final Supplier<Block> BROWN_CLOTH_SCRAP_CARPET;
+    public static final Supplier<Block> GREEN_CLOTH_SCRAP_CARPET;
+    public static final Supplier<Block> RED_CLOTH_SCRAP_CARPET;
+    public static final Supplier<Block> BLACK_CLOTH_SCRAP_CARPET;
 
     static {
-        BLOCKS = DeferredRegister.create(ForgeRegistries.BLOCKS, WholeCloth.MOD_ID);
+        BLOCKS = DeferredRegister.create(Registries.BLOCK, WholeCloth.MOD_ID);
         CLOTH_SCRAP_BLOCK = register("cloth_scrap_block", () -> clothScrapBlock(MapColor.TERRACOTTA_LIGHT_GRAY));
         WHITE_CLOTH_SCRAP_BLOCK = register("white_cloth_scrap_block", () -> clothScrapBlock(MapColor.SNOW));
         ORANGE_CLOTH_SCRAP_BLOCK = register("orange_cloth_scrap_block", () -> clothScrapBlock(MapColor.COLOR_ORANGE));
@@ -92,7 +92,7 @@ public class WCBlocks {
     public WCBlocks() {
     }
 
-    public static RegistryObject<Block> register(String name, Supplier<Block> supplier) {
+    public static Supplier<Block> register(String name, Supplier<Block> supplier) {
         return BLOCKS.register(name, supplier);
     }
 

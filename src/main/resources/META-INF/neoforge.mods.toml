@@ -1,0 +1,40 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+issueTrackerURL = "https://github.com/davidjjung/wholecloth/issues"
+license = "MIT License"
+
+[[mixins]]
+config = "wholecloth.mixins.json"
+
+[[mods]]
+modId = "wholecloth"
+version = "${mod_version}"
+logoFile = "logo.png"
+itemIcon = "wholecloth:cloth_scrap"
+configBackground = "wholecloth:textures/block/cloth_scrap_block.png"
+authors = "DavigJ"
+credits = "raspmary, noelle, Derb, jaybees"
+displayURL = "https://modrinth.com/mod/wholecloth"
+displayName = "Whole Cloth"
+description = '''Shakes up progression just a bit by adding cloth scraps to the world.'''
+
+[[dependencies.wholecloth]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.wholecloth]]
+modId = "neoforge"
+mandatory = true
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.wholecloth]]
+modId = "farmersdelight"
+mandatory = false
+versionRange = "[1.2.11,)"
+ordering = "AFTER"
+side = "BOTH"
