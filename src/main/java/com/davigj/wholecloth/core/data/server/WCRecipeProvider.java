@@ -11,7 +11,6 @@ import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.data.recipes.RecipeProvider;
 import net.minecraft.data.recipes.ShapelessRecipeBuilder;
-import net.minecraft.data.recipes.packs.VanillaRecipeProvider;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.Item;
@@ -20,9 +19,9 @@ import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.level.ItemLike;
 
+import java.util.ArrayList;
 import java.util.List;
 import java.util.concurrent.CompletableFuture;
-import java.util.function.Consumer;
 
 public class WCRecipeProvider extends RecipeProvider {
 
@@ -74,29 +73,11 @@ public class WCRecipeProvider extends RecipeProvider {
 
         List<Item> list = List.of(Items.BLACK_DYE, Items.BLUE_DYE, Items.BROWN_DYE, Items.CYAN_DYE, Items.GRAY_DYE, Items.GREEN_DYE, Items.LIGHT_BLUE_DYE, Items.LIGHT_GRAY_DYE, Items.LIME_DYE, Items.MAGENTA_DYE, Items.ORANGE_DYE, Items.PINK_DYE, Items.PURPLE_DYE, Items.RED_DYE, Items.YELLOW_DYE, Items.WHITE_DYE);
 
-        colorBlockWithDye(output, list, clothBlocks, "cloth_block");
-        colorBlockWithDye(output, list, clothCarpets, "cloth_carpet");
+        colorBlockWithDye(output, list, clothBlocks, WCItems.CLOTH_SCRAP_BLOCK.get(), "cloth_block");
+        colorBlockWithDye(output, list, clothCarpets, WCItems.CLOTH_SCRAP_CARPET.get(), "cloth_carpet");
 
         ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, WCItems.CLOTH_SCRAP.get(), 4).requires(WCItems.CLOTH_SCRAP_BLOCK.get()).group("cloth_scrap").unlockedBy("has_cloth_scrap_block", has(WCItems.CLOTH_SCRAP_BLOCK.get())).save(output);
 
-        /*
-        clothBlockDyeing(output, WCBlocks.WHITE_CLOTH_SCRAP_BLOCK.get(), WCBlocks.WHITE_CLOTH_SCRAP_CARPET.get(), net.minecraftforge.common.Tags.Items.DYES_WHITE, "white");
-        clothBlockDyeing(output, WCBlocks.ORANGE_CLOTH_SCRAP_BLOCK.get(), WCBlocks.ORANGE_CLOTH_SCRAP_CARPET.get(), net.minecraftforge.common.Tags.Items.DYES_ORANGE, "orange");
-        clothBlockDyeing(output, WCBlocks.MAGENTA_CLOTH_SCRAP_BLOCK.get(), WCBlocks.MAGENTA_CLOTH_SCRAP_CARPET.get(), net.minecraftforge.common.Tags.Items.DYES_MAGENTA, "magenta");
-        clothBlockDyeing(output, WCBlocks.LIGHT_BLUE_CLOTH_SCRAP_BLOCK.get(), WCBlocks.LIGHT_BLUE_CLOTH_SCRAP_CARPET.get(), net.minecraftforge.common.Tags.Items.DYES_LIGHT_BLUE, "light_blue");
-        clothBlockDyeing(output, WCBlocks.YELLOW_CLOTH_SCRAP_BLOCK.get(), WCBlocks.YELLOW_CLOTH_SCRAP_CARPET.get(), net.minecraftforge.common.Tags.Items.DYES_YELLOW, "yellow");
-        clothBlockDyeing(output, WCBlocks.LIME_CLOTH_SCRAP_BLOCK.get(), WCBlocks.LIME_CLOTH_SCRAP_CARPET.get(), net.minecraftforge.common.Tags.Items.DYES_LIME, "lime");
-        clothBlockDyeing(output, WCBlocks.PINK_CLOTH_SCRAP_BLOCK.get(), WCBlocks.PINK_CLOTH_SCRAP_CARPET.get(), net.minecraftforge.common.Tags.Items.DYES_PINK, "pink");
-        clothBlockDyeing(output, WCBlocks.GRAY_CLOTH_SCRAP_BLOCK.get(), WCBlocks.GRAY_CLOTH_SCRAP_CARPET.get(), net.minecraftforge.common.Tags.Items.DYES_GRAY, "gray");
-        clothBlockDyeing(output, WCBlocks.LIGHT_GRAY_CLOTH_SCRAP_BLOCK.get(), WCBlocks.LIGHT_GRAY_CLOTH_SCRAP_CARPET.get(), net.minecraftforge.common.Tags.Items.DYES_LIGHT_GRAY, "light_gray");
-        clothBlockDyeing(output, WCBlocks.CYAN_CLOTH_SCRAP_BLOCK.get(), WCBlocks.CYAN_CLOTH_SCRAP_CARPET.get(), net.minecraftforge.common.Tags.Items.DYES_CYAN, "cyan");
-        clothBlockDyeing(output, WCBlocks.PURPLE_CLOTH_SCRAP_BLOCK.get(), WCBlocks.PURPLE_CLOTH_SCRAP_CARPET.get(), net.minecraftforge.common.Tags.Items.DYES_PURPLE, "purple");
-        clothBlockDyeing(output, WCBlocks.BLUE_CLOTH_SCRAP_BLOCK.get(), WCBlocks.BLUE_CLOTH_SCRAP_CARPET.get(), net.minecraftforge.common.Tags.Items.DYES_BLUE, "blue");
-        clothBlockDyeing(output, WCBlocks.BROWN_CLOTH_SCRAP_BLOCK.get(), WCBlocks.BROWN_CLOTH_SCRAP_CARPET.get(), net.minecraftforge.common.Tags.Items.DYES_BROWN, "brown");
-        clothBlockDyeing(output, WCBlocks.GREEN_CLOTH_SCRAP_BLOCK.get(), WCBlocks.GREEN_CLOTH_SCRAP_CARPET.get(), net.minecraftforge.common.Tags.Items.DYES_GREEN, "green");
-        clothBlockDyeing(output, WCBlocks.RED_CLOTH_SCRAP_BLOCK.get(), WCBlocks.RED_CLOTH_SCRAP_CARPET.get(), net.minecraftforge.common.Tags.Items.DYES_RED, "red");
-        clothBlockDyeing(output, WCBlocks.BLACK_CLOTH_SCRAP_BLOCK.get(), WCBlocks.BLACK_CLOTH_SCRAP_CARPET.get(), net.minecraftforge.common.Tags.Items.DYES_BLACK, "black");
-         */
     }
 
     public static void clothBlockDyeing(RecipeOutput output, ItemLike clothBlock, ItemLike clothCarpet, TagKey<Item> dyeTag, String color) {
@@ -105,13 +86,20 @@ public class WCRecipeProvider extends RecipeProvider {
     }
 
 
-    protected static void colorBlockWithDye(RecipeOutput p_289666_, List<Item> p_289675_, List<Item> p_289672_, String p_289641_) {
+    protected static void colorBlockWithDye(RecipeOutput p_289666_, List<Item> p_289675_, List<Item> p_289672_,
+                                            Item base, String p_289641_) {
+        List<Item> list = new ArrayList<>(p_289672_);
+        list.add(base);
+
         for (int i = 0; i < p_289675_.size(); ++i) {
             Item item = p_289675_.get(i);
             Item item1 = p_289672_.get(i);
-            ShapelessRecipeBuilder.shapeless(RecipeCategory.BUILDING_BLOCKS, item1).requires(item).requires(Ingredient.of(p_289672_.stream().filter((p_288265_) -> {
+
+            ShapelessRecipeBuilder.shapeless(RecipeCategory.BUILDING_BLOCKS, item1).requires(item)
+                    .requires(Ingredient.of(list.stream().filter((p_288265_) -> {
                 return !p_288265_.equals(item1);
-            }).map(ItemStack::new))).group(p_289641_).unlockedBy("has_needed_dye", has(item)).save(p_289666_, ResourceLocation.fromNamespaceAndPath(WholeCloth.MOD_ID, "dye_" + getItemName(item1)));
+            }).map(ItemStack::new))).group(p_289641_).unlockedBy("has_needed_dye", has(item))
+                    .save(p_289666_, ResourceLocation.fromNamespaceAndPath(WholeCloth.MOD_ID, "dye_" + getItemName(item1)));
         }
 
     }
