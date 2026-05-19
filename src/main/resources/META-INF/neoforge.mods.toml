@@ -20,21 +20,21 @@ description = '''Shakes up progression just a bit by adding cloth scraps to the 
 
 [[dependencies.wholecloth]]
 modId = "minecraft"
-mandatory = true
+type = "required"
 versionRange = "[1.21.1,1.22)"
 ordering = "NONE"
 side = "BOTH"
 
 [[dependencies.wholecloth]]
 modId = "neoforge"
-mandatory = true
+type = "required"
 versionRange = "[21.1,)"
 ordering = "NONE"
 side = "BOTH"
 
 [[dependencies.wholecloth]]
 modId = "farmersdelight"
-mandatory = false
+type = "optional"
 versionRange = "[1.2.11,)"
 ordering = "AFTER"
 side = "BOTH"

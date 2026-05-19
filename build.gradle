@@ -46,8 +46,8 @@ sourceSets.main.resources {
 
 dependencies {
     implementation "net.neoforged:neoforge:${project.neoforge}"
-    runtimeOnly("maven.modrinth:farmers-delight:cYqC3svy")
-    compileOnly("maven.modrinth:farmers-delight:cYqC3svy")
+//    compileOnly("maven.modrinth:farmers-delight:cYqC3svy")
+//    runtimeOnly("maven.modrinth:farmers-delight:cYqC3svy")
 
     compileOnly("mezz.jei:jei-${project.mc_version}-neoforge-api:${project.jei}")
     runtimeOnly("mezz.jei:jei-${project.mc_version}-neoforge:${project.jei}")

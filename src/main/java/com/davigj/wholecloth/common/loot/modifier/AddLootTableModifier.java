@@ -12,7 +12,6 @@ import net.minecraft.world.level.storage.loot.LootContext;
 import net.minecraft.world.level.storage.loot.LootTable;
 import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 import net.neoforged.neoforge.common.loot.AddTableLootModifier;
-import vectorwing.farmersdelight.common.Configuration;
 
 import javax.annotation.Nonnull;
 import java.util.Objects;
@@ -35,14 +34,12 @@ public class AddLootTableModifier extends AddTableLootModifier {
 
     @Nonnull
     protected ObjectArrayList<ItemStack> doApply(ObjectArrayList<ItemStack> generatedLoot, LootContext context) {
-        if ((Boolean) Configuration.GENERATE_FD_CHEST_LOOT.get()) {
-            context.getResolver().get(Registries.LOOT_TABLE, this.lootTable).ifPresent((extraTable) -> {
-                LootTable var10000 = (LootTable)extraTable.value();
-                ServerLevel var10002 = context.getLevel();
-                Objects.requireNonNull(generatedLoot);
-                var10000.getRandomItemsRaw(context, LootTable.createStackSplitter(var10002, generatedLoot::add));
-            });
-        }
+        context.getResolver().get(Registries.LOOT_TABLE, this.lootTable).ifPresent((extraTable) -> {
+            LootTable var10000 = (LootTable) extraTable.value();
+            ServerLevel var10002 = context.getLevel();
+            Objects.requireNonNull(generatedLoot);
+            var10000.getRandomItemsRaw(context, LootTable.createStackSplitter(var10002, generatedLoot::add));
+        });
 
         return generatedLoot;
     }
