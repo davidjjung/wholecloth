@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "#wholecloth:cloth_blocks",
+    "#wholecloth:cloth_carpets"
+  ]
+}
